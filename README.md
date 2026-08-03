@@ -19,4 +19,4 @@ Run the tests with:
 pytest
 ```
 
-Note: `greet` does not currently recieve test coverage.
+Both `add` and `greet` are covered by the test suite.
